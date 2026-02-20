@@ -85,23 +85,6 @@ LICENSE.txt & README.md    → This file
 
 ---
 
-## ETL Processing
-
-| Job | Input Records | Output |
-|-----|---|---|---|
-| Job_ETL_Patients | 15,591 | dim_patients.csv | 
-| Job_ETL_Encounters | 1.3M | fact_encounters.csv | 
-| Job_ETL_Conditions | 871K | fact_conditions.csv | 
-| Job_ETL_Procedures | 2.4M | fact_procedures.csv | 
-| Job_ETL_Medications | 1.5M | fact_medications.csv | 
-| Job_ETL_Organizations | 6,795 | dim_organizations.csv | 
-| Job_ETL_Providers | 38,842 | dim_providers.csv | 
-| Job_Dim_Payers | 10 | dim_payers.csv | 
-
-
-
----
-
 ## Data Flow
 
 ```
@@ -150,3 +133,4 @@ MIT License - See LICENSE.txt
 ---
 
 *Fifth-year student project - EMSI Engineering School*
+
