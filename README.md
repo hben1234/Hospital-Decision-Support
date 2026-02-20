@@ -102,7 +102,7 @@ Power BI (Visualization)
 ## Key Features
 
 - ✓ 5.3M healthcare records processed
-- ✓ Star schema design (dimensions + facts)
+- ✓ constellation schema design (dimensions + facts)
 - ✓ 25+ analytics KPIs in Power BI
 - ✓ Automated data validation
 - ✓ Clean CSV output format
@@ -133,4 +133,5 @@ MIT License - See LICENSE.txt
 ---
 
 *Fifth-year student project - EMSI Engineering School*
+
 
