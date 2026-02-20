@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Ah9-YN4lEfCYKJN7BL0pJQ" name="organizations" dataPackage="_Ah9-Yd4lEfCYKJN7BL0pJQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/houda/Desktop/IIR/5IIR/PFA/DATASETS/synthea-patient-pop2-csv/organizations.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Ah9-Yd4lEfCYKJN7BL0pJQ" name="default" dataManager="_Ah9-YN4lEfCYKJN7BL0pJQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Ah9-Yt4lEfCYKJN7BL0pJQ" id="_ZVUOIN4jEfCYKJN7BL0pJQ" label="organizations_metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-Y94lEfCYKJN7BL0pJQ" label="Id" length="36" talendType="id_String" key="true" nullable="false" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-ZN4lEfCYKJN7BL0pJQ" label="NAME" length="100" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-Zd4lEfCYKJN7BL0pJQ" label="ADDRESS" length="266" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-Zt4lEfCYKJN7BL0pJQ" label="CITY" length="64" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-Z94lEfCYKJN7BL0pJQ" label="STATE" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-aN4lEfCYKJN7BL0pJQ" label="ZIP" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-ad4lEfCYKJN7BL0pJQ" label="LAT" length="-1" precision="15" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-at4lEfCYKJN7BL0pJQ" label="LON" length="-1" precision="15" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-a94lEfCYKJN7BL0pJQ" label="PHONE" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-bN4lEfCYKJN7BL0pJQ" label="REVENUE" length="-1" precision="2" talendType="id_BigDecimal" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Ah9-bd4lEfCYKJN7BL0pJQ" label="UTILIZATION" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

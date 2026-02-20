@@ -1,0 +1,50 @@
+MIT License
+
+Copyright (c) 2025-2026 Hoda
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER FOR HEALTHCARE DATA
+
+This project processes healthcare-related data and medical information. Users of
+this software should be aware of the following:
+
+1. DATA SENSITIVITY
+   - Sample data included is for demonstration purposes only
+   - In production use, ensure compliance with HIPAA and local privacy laws
+   - Implement proper access controls and encryption
+
+2. ACCURACY
+   - The software is provided as-is without medical guarantee
+   - Results should be validated by qualified healthcare professionals
+   - Do not use as sole source for clinical decision-making
+
+3. DATA PROTECTION
+   - Implement appropriate security measures in production
+   - Regularly backup data and test recovery procedures
+   - Monitor access logs and maintain audit trails
+
+4. COMPLIANCE
+   - Ensure compliance with healthcare regulations (HIPAA, GDPR, etc.)
+   - Review and update policies as regulations change
+   - Consult legal and compliance teams before deployment
+
+
