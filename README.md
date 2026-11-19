@@ -1,12 +1,6 @@
 # Hospital Decision Support System
 
-A comprehensive Data Engineering and Business Intelligence project that processes and transforms over 5.3 million medical records using the Synthea™ dataset (simulating the healthcare population of Massachusetts). This pipeline uses Talend for ETL (Extract, Transform, Load) operations and Power BI to deliver interactive, decision-making dashboards for clinical and financial analytics.
-
-**Project:** (5IIR - EMSI)  
-**Author:** Houda Bennani 
-**School:** EMSI
-
----
+A comprehensive Data Engineering and Business Intelligence project that processes and transforms medical records using the Synthea™ dataset (simulating the healthcare population of Massachusetts). This pipeline uses Talend for ETL (Extract, Transform, Load) operations and Power BI to deliver interactive, decision-making dashboards for clinical and financial analytics.
 
 ## What is this?
 
